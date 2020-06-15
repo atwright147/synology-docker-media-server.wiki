@@ -1,7 +1,7 @@
 ## Set up
 
 1. Install Docker via the Synology Package Manager (this should also create a folder called `docker`)
-1. Create a user group called `docker`
+1. Create a user group called `docker` (via the web UI is fine)
 1. Add your user (`Admin`) to the new `docker` user group
 1. Copy and paste the contents of `docker-compose.yml`, `down.sh` and `setup-tun.sh` into the `docker` folder
 1. Configure `setup-tun.sh` to run automatically at startup: Control Panel > Task Scheduler > Create > Triggered task. Configure to run as root and enter `/volume1/path/to/setup-tun.sh` as the User-defined script
