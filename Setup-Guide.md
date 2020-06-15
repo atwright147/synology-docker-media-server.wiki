@@ -1,6 +1,6 @@
 ## Set up
 
-1. Install Docker via the Synology Package Manager (this should also create a folder called `docker`
+1. Install Docker via the Synology Package Manager (this should also create a folder called `docker`)
 1. Create a user group called `docker`
 1. Add your user (`Admin`) to the new `docker` user group
 1. Copy and paste the contents of `docker-compose.yml`, `down.sh` and `setup-tun.sh` into the `docker` folder
